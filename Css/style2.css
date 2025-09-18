@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", serif;
+}
+body {
+    min-height: 100vh;
+    background: #f1f1f1;
+    color: #fdfcfd;
+}
+
+/* Header */
+header {
+  background-color: #4e0215;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+header h2 {
+  color: #fdfcfd;
+  font-size: 15px;
+}
+
+header nav a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: #faf9f9;
+  font-weight: 500;
+  transition: color 0.3s;
+  font-size: 15px;
+}
+
+header nav a:hover {
+  color: #ffb703;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  display: flex;
+  background-color: #4e0215;
+  font-size: 0.9rem;
+  color: #fdfcfd;
+}
+
+/* Fondo principal */
+.main-content {
+  background-image: url('fondo.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 80vh;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration-line: none;
+  font-size: 15px;
+  
+}
+
+/* formulario y landing */
+
+.form-wrapper {
+  background-color: #520518;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 0 20px #3838381a;
+}
+
+/* Contenedor */
+.container {
+  display: flex;
+  align-items:center;  
+  justify-content: center;
+  min-height: 70dvh;
+  width: 100%;
+  border-radius: 20px;
+}
+
+.form-wrapper {
+  display: flex;
+  max-width: 1080px;
+  width: 100%;
+  min-height: 500px; /* Altura mínima para que se vea bien la imagen */
+  border-radius: 35px;
+  overflow:initial; /* Importante para que la imagen no se desborde */
+  background-color: #4e0215;
+  box-shadow:  0 20px 20px #1616161a;
+}
+
+/* Imagen lateral */
+.form-image {
+  flex: 1;
+  background-size: contain;
+  background-position: center;
+  padding-top: 100px;
+}
+
+.form-image2 {
+  flex: 1;
+  opacity: 80%;
+  background-size: contain;
+  background-position: center;
+}
+
+/* Contenido del formulario */
+.form-content {
+  flex: 1.2;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding-top: 20px;
+  font-size: 15px;
+ 
+}
+.form-content h2 {
+  margin-bottom: 1.5rem;
+  color: #faf9f9;
+  
+}
+/* Formulario */
+form {
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+  
+}
+
+input {
+  padding: 12px;
+  margin-bottom: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 35px;
+  transition: border-color 0.3s, background-color 0.3s;
+}
+
+input:focus {
+  border-color: #ffb703;
+  background-color: #eef6ff;
+  outline: none;
+  
+}
+
+
+/* Botones */
+button {
+  padding: 12px;
+  margin-bottom: 1rem;
+  background: #ffb703;
+  color: #fdfcfd;
+  font-size: 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+  
+  
+}
+
+a {
+  text-decoration: none;
+  color: #fdfcfd ;
+}
+
+
+button:hover {
+  background: #f3cd6d;
+  color: #333;
+}
+
+/* Botones sociales con ícono */
+.social-btn {
+  background-color: #ffffff;
+  color: #333;
+  border: 1px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.social-btn:hover {
+  background-color: #f7da90;
+}
+
+/* Checkbox */
+.checkbox-remember {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.checkbox-remember input {
+  width: auto;
+  margin: 0;
+  transform: scale(1.2);
+  cursor: pointer;
+  
+}
+
+
+.forgot-password {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: #fdfdfd;
+  cursor: pointer;
+  text-align: right;  
+  padding-right: 5px;
+  padding-top: 0px;
+  margin-bottom: 0.5rem;
+  
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.site-footer {
+  background: #4e0215;
+  border-top: 1px solid #e6e6e6;
+  padding: 12px 20px;
+}
+
+.site-footer .footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  color: #d3d2d2;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .form-wrapper {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .form-image, .form-image2 {
+    display: none; /* Ocultar la imagen en pantallas pequeñas */
+  }
+
+  .form-content {
+    flex: none;
+    width: 100%;
+    padding: 1rem;
+  }
+}

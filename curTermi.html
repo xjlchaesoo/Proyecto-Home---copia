@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal UTEC</title>
+  
+  <link rel="stylesheet" href="Css/style.css">
+  <!-- Google iconos -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" rel="stylesheet" />
+</head>
+<body>
+  <div class="container">
+     <!-- Dropdown de perfil de usuario -->
+ <div class="user-profile-dropdown" id="userProfileDropdown">
+  <button class="icon-btn" aria-label="Buscar">
+    <span class="material-symbols-rounded">search</span>
+  </button>
+  <button class="icon-btn" aria-label="Notificaciones">
+    <span class="material-symbols-rounded">notifications</span>
+  </button>
+  <button class="user-profile-btn" id="userProfileBtn" aria-label="Perfil de usuario">
+    <img src="Img/avatar.png" alt="Foto de usuario" class="user-avatar">
+    <span class="material-symbols-rounded">expand_more</span>
+  </button>
+  <div class="user-profile-menu" id="userProfileMenu">
+    <div class="user-info">
+      <img src="Img/avatar.png" alt="Foto de usuario" class="user-avatar-large">
+      <span class="user-name">Alejandra Guillen</span>
+    </div>
+    <ul>
+      <li><a href="#"><span class="material-symbols-rounded">help</span> Ayuda</a></li>
+      <li><a href="#"><span class="material-symbols-rounded">logout</span> Cerrar sesión</a></li>
+    </ul>
+  </div>
+</div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <header class="sidebar-header">
+        <a href="#" class="header-logo">
+          <img src="Img/uteclogo.png" alt="Logo UTEC" height="80">
+        </a>
+        <button class="sidebar-toggler">
+          <span class="material-symbols-rounded">chevron_left</span>
+        </button>
+      </header>
+      <nav class="sidebar-nav">
+        <!-- nav principal -->
+        <ul class="nav-list primary-nav">
+          <li class="nav-item dropdown-container">
+            <a href="#" class="nav-link dropdown-toggle">
+              <span class="material-symbols-rounded">dashboard</span>
+              <span class="nav-label">Panel</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-title">Panel</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown-container">
+            <a href="#" class="nav-link dropdown-toggle">
+              <span class="material-symbols-rounded">calendar_month</span>
+              <span class="nav-label">Categoría 2</span>
+              <span class="dropdown-icon material-symbols-rounded">keyboard_arrow_down</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-title">Subcategoría 2</a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-link">Subcategoría</a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-link">Subcategoría</a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-link">Subcategoría</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown-container">
+            <a href="#" class="nav-link dropdown-toggle">
+              <span class="material-symbols-rounded">notification_important</span>
+              <span class="nav-label">Notificaciones</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-title">Notificaciones</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown-container">
+            <a href="#" class="nav-link dropdown-toggle">
+              <span class="material-symbols-rounded">library_add</span>
+              <span class="nav-label">Categoría 4</span>
+              <span class="dropdown-icon material-symbols-rounded">keyboard_arrow_down</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-title">Subcategoría 2</a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-link">Subcategoría</a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-link">Subcategoría</a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-link">Subcategoría</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown-container">
+            <a href="#" class="nav-link dropdown-toggle">
+              <span class="material-symbols-rounded">star</span>
+              <span class="nav-label">Categoría 5</span>
+              <span class="dropdown-icon material-symbols-rounded">keyboard_arrow_down</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-title">Subcategoría 2</a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-link">Subcategoría</a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-link">Subcategoría</a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-link">Subcategoría</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <span class="material-symbols-rounded">settings</span>
+              <span class="nav-label">Configuraciones</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-title">Configuraciones</a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+        <!-- nav secundario -->
+        <ul class="nav-list secundary-nav">
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <span class="material-symbols-rounded">help</span>
+              <span class="nav-label">Ayuda</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-title">Ayuda</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <span class="material-symbols-rounded">logout</span>
+              <span class="nav-label">Cerrar sesión</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="nav-item">
+                <a href="#" class="nav-link dropdown-title">Cerrar sesión</a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+      <header>
+       <h1>Portal Educativo UTEC</h1>
+        <p>Corrección y gestión de tareas de los estudiantes.</p>
+      </header>
+
+      <!-- Filtros -->
+      <div class="filters">
+  <button data-url="index.html">Todas las tareas</button>
+  <button data-url="pracDiarias.html">Práctica diaria</button>
+  <button data-url="curPublic.html">Cursos públicos</button>
+  <button data-url="curTermi.html">Cursos Terminados</button>
+</div>
+      <section class="section-table">
+      <!-- Búsqueda -->
+      <div class="search-bar">
+        <input type="text" id="workName" placeholder="Nombre del trabajo">
+        <select id="courseSelect">
+          <option value="" class="courseSelect">Elegir curso</option>
+          <option value="Design Training Camp" class="courseSelect">Cusros Terminados</option>
+          <option value="Interactive Course" class="courseSelect">Practicas Diarias</option>
+        </select>
+        <button onclick="searchWork()">Buscar</button>
+        <button class="export">Exportar</button>
+      </div>
+
+      <!-- Tabla -->
+    
+      <table>
+        <thead>
+          <tr>
+            <th>Nombre del trabajo</th>
+            <th>Nombre del curso</th>
+            <th>Fecha de actualización</th>
+            <th>Completado / Pendiente</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="workTable">
+          <tr>
+            <td>Diseño de interfaz</td>
+            <td>Cursos Terminados</td>
+            <td>2022.02.28 22:25</td>
+            <td>63 / 63</td>
+            <td>
+              <button class="operation-btn notice">Notificar</button>
+              <button class="operation-btn reply">Responder</button>
+              <button class="operation-btn cancel">Cancelar</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Programacion I</td>
+            <td>Curso Terminado</td>
+            <td>2022.02.23 22:40</td>
+            <td>12 / 58</td>
+            <td>
+              <button class="operation-btn notice">Notificar</button>
+              <button class="operation-btn reply">Responder</button>
+              <button class="operation-btn cancel">Cancelar</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Desarrollo de plataformas</td>
+            <td>Cursos Terminados</td>
+            <td>2022.02.23 18:45</td>
+            <td>58 / 58</td>
+            <td>
+              <button class="operation-btn notice">Notificar</button>
+              <button class="operation-btn reply">Responder</button>
+              <button class="operation-btn cancel">Cancelar</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Base de Datos</td>
+            <td>Cursos Terminados</td>
+            <td>2022.02.23 22:40</td>
+            <td>58 / 58</td>
+            <td>
+              <button class="operation-btn notice">Notificar</button>
+              <button class="operation-btn reply">Responder</button>
+              <button class="operation-btn cancel">Cancelar</button>
+            </td>
+          </tr>
+          </tr>
+        </tbody>
+      </table>
+    
+    </main>
+  </div>
+  </section>
+   <footer class="site-footer">
+    <div class="footer-content">
+      <span>© 2025 UTEC — Alejandra Carolina Guillen Campos</span>
+    </div>
+  </footer>
+
+ 
+
+
+  <script src="Js/script.js"></script>
+</body>
+
+</html>
